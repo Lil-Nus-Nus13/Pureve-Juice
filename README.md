@@ -1,2 +1,2 @@
 # Pureve-Juice
-TugPrak Lil Nus Nus
+TugPrak LNN
