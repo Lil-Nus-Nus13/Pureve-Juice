@@ -1,0 +1,11 @@
+{
+  "faq": {
+    "stevia": "Stevia adalah pemanis alami nol kalori yang dipakai sebagai alternatif gula.",
+    "jam_tunggu": "Estimasi waktu tunggu tergantung antrean outlet; untuk pesanan banyak disarankan konfirmasi ke admin.",
+    "order": "Siapkan nama penerima & daftar item. Admin akan kirim struk/nota, lalu kirim bukti transfer (dan alamat jika dikirim)."
+  },
+  "stok": {
+    "mango_juice": {"nama": "Mango Juice", "ready": true, "sisa": 12},
+    "veggie_mix": {"nama": "Veggie Mix", "ready": true, "sisa": 8}
+  }
+}
