@@ -22,59 +22,425 @@
     }
   ],
   "menu": [
-    { "id": "JC01", "kategori": "Juice", "nama": "Alpukat", "harga": 14000, "rekomendasi": true, "stok_status": "tersedia" },
-    { "id": "JC02", "kategori": "Juice", "nama": "Apel", "harga": 14000, "rekomendasi": false, "stok_status": "tersedia" },
-    { "id": "JC03", "kategori": "Juice", "nama": "Buah Naga", "harga": 14000, "rekomendasi": false, "stok_status": "tersedia" },
-    { "id": "JC04", "kategori": "Juice", "nama": "Jambu Biji", "harga": 9000, "rekomendasi": false, "stok_status": "tersedia" },
-    { "id": "JC05", "kategori": "Juice", "nama": "Kurma", "harga": 12000, "rekomendasi": false, "stok_status": "tersedia" },
-    { "id": "JC06", "kategori": "Juice", "nama": "Lemon", "harga": 14000, "rekomendasi": false, "stok_status": "tersedia" },
-    { "id": "JC07", "kategori": "Juice", "nama": "Mangga", "harga": 14000, "rekomendasi": true, "stok_status": "tersedia" },
-    { "id": "JC08", "kategori": "Juice", "nama": "Nanas", "harga": 13000, "rekomendasi": true, "stok_status": "tersedia" },
-    { "id": "JC09", "kategori": "Juice", "nama": "Pisang", "harga": 12000, "rekomendasi": false, "stok_status": "tersedia" },
-    { "id": "JC10", "kategori": "Juice", "nama": "Sirsak", "harga": 12000, "rekomendasi": false, "stok_status": "tersedia" },
-    { "id": "JC11", "kategori": "Juice", "nama": "Strawberry", "harga": 14000, "rekomendasi": true, "stok_status": "tersedia" },
-    { "id": "JC12", "kategori": "Juice", "nama": "Sunkist", "harga": 14000, "rekomendasi": false, "stok_status": "tersedia" },
-    { "id": "JC13", "kategori": "Juice", "nama": "Wortel", "harga": 11000, "rekomendasi": false, "stok_status": "tersedia" },
-
-    { "id": "JC14", "kategori": "Juice", "nama": "Apple Breeze", "komposisi": "Apel, Lemon", "harga": 17000, "rekomendasi": false, "stok_status": "tersedia" },
-    { "id": "JC15", "kategori": "Juice", "nama": "Apple Splash", "komposisi": "Apel, Nanas", "harga": 17000, "rekomendasi": true, "stok_status": "tersedia" },
-    { "id": "JC16", "kategori": "Juice", "nama": "Apple Berry", "komposisi": "Apel, Strawberry", "harga": 18000, "rekomendasi": false, "stok_status": "tersedia" },
-    { "id": "JC17", "kategori": "Juice", "nama": "Apple Glow", "komposisi": "Apel, Wortel", "harga": 16000, "rekomendasi": false, "stok_status": "tersedia" },
-    { "id": "JC18", "kategori": "Juice", "nama": "Berry Banana", "komposisi": "Strawberry, Pisang", "harga": 17000, "rekomendasi": true, "stok_status": "tersedia" },
-    { "id": "JC19", "kategori": "Juice", "nama": "Berry Splash", "komposisi": "Strawberry, Nanas", "harga": 17000, "rekomendasi": false, "stok_status": "tersedia" },
-    { "id": "JC20", "kategori": "Juice", "nama": "Berry Breeze", "komposisi": "Strawberry, Lemon", "harga": 17000, "rekomendasi": false, "stok_status": "tersedia" },
-    { "id": "JC21", "kategori": "Juice", "nama": "Berry Snow", "komposisi": "Strawberry, Sirsak", "harga": 17000, "rekomendasi": true, "stok_status": "tersedia" },
-    { "id": "JC22", "kategori": "Juice", "nama": "Carrot Breeze", "komposisi": "Wortel, Lemon", "harga": 15000, "rekomendasi": false, "stok_status": "tersedia" },
-
-    { "id": "JC23", "kategori": "Juice", "nama": "Guava Breeze", "komposisi": "Jambu Biji, Lemon", "harga": 15000, "rekomendasi": false, "stok_status": "tersedia" },
-    { "id": "JC24", "kategori": "Juice", "nama": "Mango Berry", "komposisi": "Mangga, Strawberry", "harga": 18000, "rekomendasi": true, "stok_status": "tersedia" },
-    { "id": "JC25", "kategori": "Juice", "nama": "Purple Banana", "komposisi": "Buah Naga, Pisang", "harga": 17000, "rekomendasi": true, "stok_status": "tersedia" },
-    { "id": "JC26", "kategori": "Juice", "nama": "Purple Berry", "komposisi": "Buah Naga, Strawberry", "harga": 18000, "rekomendasi": false, "stok_status": "tersedia" },
-    { "id": "JC27", "kategori": "Juice", "nama": "Purple Breeze", "komposisi": "Buah Naga, Lemon", "harga": 17000, "rekomendasi": false, "stok_status": "tersedia" },
-    { "id": "JC28", "kategori": "Juice", "nama": "Berry Fusion", "komposisi": "Strawberry, Mangga, Sirsak", "harga": 19000, "rekomendasi": true, "stok_status": "tersedia" },
-    { "id": "JC29", "kategori": "Juice", "nama": "Purple Fusion", "komposisi": "Buah Naga, Mangga, Nanas", "harga": 19000, "rekomendasi": false, "stok_status": "tersedia" },
-    { "id": "JC30", "kategori": "Juice", "nama": "Sunberry Fusion", "komposisi": "Apel, Strawberry, Nanas", "harga": 19000, "rekomendasi": true, "stok_status": "tersedia" },
-    { "id": "JC31", "kategori": "Juice", "nama": "Tropical Fusion", "komposisi": "Wortel, Strawberry, Nanas", "harga": 18000, "rekomendasi": false, "stok_status": "tersedia" },
-
-    { "id": "VG01", "kategori": "Veggie", "nama": "Apple Veggie", "komposisi": "Apel, Pakcoy, Timun", "harga": 16000, "rekomendasi": false, "stok_status": "tersedia" },
-    { "id": "VG02", "kategori": "Veggie", "nama": "Avocado Veggie", "komposisi": "Alpukat, Pakcoy, Timun", "harga": 16000, "rekomendasi": true, "stok_status": "tersedia" },
-    { "id": "VG03", "kategori": "Veggie", "nama": "Banana Veggie", "komposisi": "Pisang, Pakcoy, Timun", "harga": 14000, "rekomendasi": false, "stok_status": "tersedia" },
-    { "id": "VG04", "kategori": "Veggie", "nama": "Lemon Veggie", "komposisi": "Lemon, Pakcoy, Timun", "harga": 16000, "rekomendasi": true, "stok_status": "tersedia" },
-    { "id": "VG05", "kategori": "Veggie", "nama": "Mango Veggie", "komposisi": "Mangga, Pakcoy, Timun", "harga": 16000, "rekomendasi": true, "stok_status": "tersedia" },
-    { "id": "VG06", "kategori": "Veggie", "nama": "Pineapple Veggie", "komposisi": "Nanas, Pakcoy, Timun", "harga": 15000, "rekomendasi": true, "stok_status": "tersedia" },
-    { "id": "VG07", "kategori": "Veggie", "nama": "Purple Veggie", "komposisi": "Buah Naga, Pakcoy, Timun", "harga": 16000, "rekomendasi": false, "stok_status": "tersedia" },
-    { "id": "VG08", "kategori": "Veggie", "nama": "Sunkist Veggie", "komposisi": "Sunkist, Pakcoy, Timun", "harga": 16000, "rekomendasi": false, "stok_status": "tersedia" },
-
-    { "id": "SM01", "kategori": "Smoothie", "nama": "Avocado Smoothie", "komposisi": "Alpukat, Yogurt, Milk Base, Oat", "harga": 21000, "rekomendasi": true, "stok_status": "tersedia" },
-    { "id": "SM02", "kategori": "Smoothie", "nama": "Banana Smoothie", "komposisi": "Pisang, Yogurt, Milk Base, Oat", "harga": 18000, "rekomendasi": false, "stok_status": "tersedia" },
-    { "id": "SM03", "kategori": "Smoothie", "nama": "Date Smoothie", "komposisi": "Kurma, Yogurt, Milk Base, Oat", "harga": 18000, "rekomendasi": false, "stok_status": "tersedia" },
-    { "id": "SM04", "kategori": "Smoothie", "nama": "Mango Smoothie", "komposisi": "Mangga, Yogurt, Milk Base, Oat", "harga": 19000, "rekomendasi": true, "stok_status": "tersedia" },
-    { "id": "SM05", "kategori": "Smoothie", "nama": "Strawberry Smoothie", "komposisi": "Strawberry, Yogurt, Milk Base, Oat", "harga": 21000, "rekomendasi": true, "stok_status": "tersedia" },
-    { "id": "SM06", "kategori": "Smoothie", "nama": "Sunkist Smoothie", "komposisi": "Sunkist, Yogurt, Milk Base, Oat", "harga": 21000, "rekomendasi": false, "stok_status": "tersedia" },
-
-    { "id": "UB01", "kategori": "Ube", "nama": "Mango Ube", "komposisi": "Mangga, Ube, Oat", "harga": 22000, "rekomendasi": false, "stok_status": "tersedia" },
-    { "id": "UB02", "kategori": "Ube", "nama": "Pineapple Ube", "komposisi": "Nanas, Ube, Oat", "harga": 22000, "rekomendasi": true, "stok_status": "tersedia" },
-    { "id": "UB03", "kategori": "Ube", "nama": "Sunkist Ube", "komposisi": "Sunkist, Ube, Oat", "harga": 24000, "rekomendasi": true, "stok_status": "tersedia" }
+    {
+      "id": "JC01",
+      "kategori": "Juice",
+      "nama": "Alpukat",
+      "harga": 14000,
+      "rekomendasi": true,
+      "stok_status": "tersedia"
+    },
+    {
+      "id": "JC02",
+      "kategori": "Juice",
+      "nama": "Apel",
+      "harga": 14000,
+      "rekomendasi": false,
+      "stok_status": "tersedia"
+    },
+    {
+      "id": "JC03",
+      "kategori": "Juice",
+      "nama": "Buah Naga",
+      "harga": 14000,
+      "rekomendasi": false,
+      "stok_status": "tersedia"
+    },
+    {
+      "id": "JC04",
+      "kategori": "Juice",
+      "nama": "Jambu Biji",
+      "harga": 9000,
+      "rekomendasi": false,
+      "stok_status": "tersedia"
+    },
+    {
+      "id": "JC05",
+      "kategori": "Juice",
+      "nama": "Kurma",
+      "harga": 12000,
+      "rekomendasi": false,
+      "stok_status": "tersedia"
+    },
+    {
+      "id": "JC06",
+      "kategori": "Juice",
+      "nama": "Lemon",
+      "harga": 14000,
+      "rekomendasi": false,
+      "stok_status": "tersedia"
+    },
+    {
+      "id": "JC07",
+      "kategori": "Juice",
+      "nama": "Mangga",
+      "harga": 14000,
+      "rekomendasi": true,
+      "stok_status": "tersedia"
+    },
+    {
+      "id": "JC08",
+      "kategori": "Juice",
+      "nama": "Nanas",
+      "harga": 13000,
+      "rekomendasi": true,
+      "stok_status": "tersedia"
+    },
+    {
+      "id": "JC09",
+      "kategori": "Juice",
+      "nama": "Pisang",
+      "harga": 12000,
+      "rekomendasi": false,
+      "stok_status": "tersedia"
+    },
+    {
+      "id": "JC10",
+      "kategori": "Juice",
+      "nama": "Sirsak",
+      "harga": 12000,
+      "rekomendasi": false,
+      "stok_status": "tersedia"
+    },
+    {
+      "id": "JC11",
+      "kategori": "Juice",
+      "nama": "Strawberry",
+      "harga": 14000,
+      "rekomendasi": true,
+      "stok_status": "tersedia"
+    },
+    {
+      "id": "JC12",
+      "kategori": "Juice",
+      "nama": "Sunkist",
+      "harga": 14000,
+      "rekomendasi": false,
+      "stok_status": "tersedia"
+    },
+    {
+      "id": "JC13",
+      "kategori": "Juice",
+      "nama": "Wortel",
+      "harga": 11000,
+      "rekomendasi": false,
+      "stok_status": "tersedia"
+    },
+    {
+      "id": "JC14",
+      "kategori": "Juice",
+      "nama": "Apple Breeze",
+      "komposisi": "Apel, Lemon",
+      "harga": 17000,
+      "rekomendasi": false,
+      "stok_status": "tersedia"
+    },
+    {
+      "id": "JC15",
+      "kategori": "Juice",
+      "nama": "Apple Splash",
+      "komposisi": "Apel, Nanas",
+      "harga": 17000,
+      "rekomendasi": true,
+      "stok_status": "tersedia"
+    },
+    {
+      "id": "JC16",
+      "kategori": "Juice",
+      "nama": "Apple Berry",
+      "komposisi": "Apel, Strawberry",
+      "harga": 18000,
+      "rekomendasi": false,
+      "stok_status": "tersedia"
+    },
+    {
+      "id": "JC17",
+      "kategori": "Juice",
+      "nama": "Apple Glow",
+      "komposisi": "Apel, Wortel",
+      "harga": 16000,
+      "rekomendasi": false,
+      "stok_status": "tersedia"
+    },
+    {
+      "id": "JC18",
+      "kategori": "Juice",
+      "nama": "Berry Banana",
+      "komposisi": "Strawberry, Pisang",
+      "harga": 17000,
+      "rekomendasi": true,
+      "stok_status": "tersedia"
+    },
+    {
+      "id": "JC19",
+      "kategori": "Juice",
+      "nama": "Berry Splash",
+      "komposisi": "Strawberry, Nanas",
+      "harga": 17000,
+      "rekomendasi": false,
+      "stok_status": "tersedia"
+    },
+    {
+      "id": "JC20",
+      "kategori": "Juice",
+      "nama": "Berry Breeze",
+      "komposisi": "Strawberry, Lemon",
+      "harga": 17000,
+      "rekomendasi": false,
+      "stok_status": "tersedia"
+    },
+    {
+      "id": "JC21",
+      "kategori": "Juice",
+      "nama": "Berry Snow",
+      "komposisi": "Strawberry, Sirsak",
+      "harga": 17000,
+      "rekomendasi": true,
+      "stok_status": "tersedia"
+    },
+    {
+      "id": "JC22",
+      "kategori": "Juice",
+      "nama": "Carrot Breeze",
+      "komposisi": "Wortel, Lemon",
+      "harga": 15000,
+      "rekomendasi": false,
+      "stok_status": "tersedia"
+    },
+    {
+      "id": "JC23",
+      "kategori": "Juice",
+      "nama": "Guava Breeze",
+      "komposisi": "Jambu Biji, Lemon",
+      "harga": 15000,
+      "rekomendasi": false,
+      "stok_status": "tersedia"
+    },
+    {
+      "id": "JC24",
+      "kategori": "Juice",
+      "nama": "Mango Berry",
+      "komposisi": "Mangga, Strawberry",
+      "harga": 18000,
+      "rekomendasi": true,
+      "stok_status": "tersedia"
+    },
+    {
+      "id": "JC25",
+      "kategori": "Juice",
+      "nama": "Purple Banana",
+      "komposisi": "Buah Naga, Pisang",
+      "harga": 17000,
+      "rekomendasi": true,
+      "stok_status": "tersedia"
+    },
+    {
+      "id": "JC26",
+      "kategori": "Juice",
+      "nama": "Purple Berry",
+      "komposisi": "Buah Naga, Strawberry",
+      "harga": 18000,
+      "rekomendasi": false,
+      "stok_status": "tersedia"
+    },
+    {
+      "id": "JC27",
+      "kategori": "Juice",
+      "nama": "Purple Breeze",
+      "komposisi": "Buah Naga, Lemon",
+      "harga": 17000,
+      "rekomendasi": false,
+      "stok_status": "tersedia"
+    },
+    {
+      "id": "JC28",
+      "kategori": "Juice",
+      "nama": "Berry Fusion",
+      "komposisi": "Strawberry, Mangga, Sirsak",
+      "harga": 19000,
+      "rekomendasi": true,
+      "stok_status": "tersedia"
+    },
+    {
+      "id": "JC29",
+      "kategori": "Juice",
+      "nama": "Purple Fusion",
+      "komposisi": "Buah Naga, Mangga, Nanas",
+      "harga": 19000,
+      "rekomendasi": false,
+      "stok_status": "tersedia"
+    },
+    {
+      "id": "JC30",
+      "kategori": "Juice",
+      "nama": "Sunberry Fusion",
+      "komposisi": "Apel, Strawberry, Nanas",
+      "harga": 19000,
+      "rekomendasi": true,
+      "stok_status": "tersedia"
+    },
+    {
+      "id": "JC31",
+      "kategori": "Juice",
+      "nama": "Tropical Fusion",
+      "komposisi": "Wortel, Strawberry, Nanas",
+      "harga": 18000,
+      "rekomendasi": false,
+      "stok_status": "tersedia"
+    },
+    {
+      "id": "VG01",
+      "kategori": "Veggie",
+      "nama": "Apple Veggie",
+      "komposisi": "Apel, Pakcoy, Timun",
+      "harga": 16000,
+      "rekomendasi": false,
+      "stok_status": "tersedia"
+    },
+    {
+      "id": "VG02",
+      "kategori": "Veggie",
+      "nama": "Avocado Veggie",
+      "komposisi": "Alpukat, Pakcoy, Timun",
+      "harga": 16000,
+      "rekomendasi": true,
+      "stok_status": "tersedia"
+    },
+    {
+      "id": "VG03",
+      "kategori": "Veggie",
+      "nama": "Banana Veggie",
+      "komposisi": "Pisang, Pakcoy, Timun",
+      "harga": 14000,
+      "rekomendasi": false,
+      "stok_status": "tersedia"
+    },
+    {
+      "id": "VG04",
+      "kategori": "Veggie",
+      "nama": "Lemon Veggie",
+      "komposisi": "Lemon, Pakcoy, Timun",
+      "harga": 16000,
+      "rekomendasi": true,
+      "stok_status": "tersedia"
+    },
+    {
+      "id": "VG05",
+      "kategori": "Veggie",
+      "nama": "Mango Veggie",
+      "komposisi": "Mangga, Pakcoy, Timun",
+      "harga": 16000,
+      "rekomendasi": true,
+      "stok_status": "tersedia"
+    },
+    {
+      "id": "VG06",
+      "kategori": "Veggie",
+      "nama": "Pineapple Veggie",
+      "komposisi": "Nanas, Pakcoy, Timun",
+      "harga": 15000,
+      "rekomendasi": true,
+      "stok_status": "tersedia"
+    },
+    {
+      "id": "VG07",
+      "kategori": "Veggie",
+      "nama": "Purple Veggie",
+      "komposisi": "Buah Naga, Pakcoy, Timun",
+      "harga": 16000,
+      "rekomendasi": false,
+      "stok_status": "tersedia"
+    },
+    {
+      "id": "VG08",
+      "kategori": "Veggie",
+      "nama": "Sunkist Veggie",
+      "komposisi": "Sunkist, Pakcoy, Timun",
+      "harga": 16000,
+      "rekomendasi": false,
+      "stok_status": "tersedia"
+    },
+    {
+      "id": "SM01",
+      "kategori": "Smoothie",
+      "nama": "Avocado Smoothie",
+      "komposisi": "Alpukat, Yogurt, Milk Base, Oat",
+      "harga": 21000,
+      "rekomendasi": true,
+      "stok_status": "tersedia"
+    },
+    {
+      "id": "SM02",
+      "kategori": "Smoothie",
+      "nama": "Banana Smoothie",
+      "komposisi": "Pisang, Yogurt, Milk Base, Oat",
+      "harga": 18000,
+      "rekomendasi": false,
+      "stok_status": "tersedia"
+    },
+    {
+      "id": "SM03",
+      "kategori": "Smoothie",
+      "nama": "Date Smoothie",
+      "komposisi": "Kurma, Yogurt, Milk Base, Oat",
+      "harga": 18000,
+      "rekomendasi": false,
+      "stok_status": "tersedia"
+    },
+    {
+      "id": "SM04",
+      "kategori": "Smoothie",
+      "nama": "Mango Smoothie",
+      "komposisi": "Mangga, Yogurt, Milk Base, Oat",
+      "harga": 19000,
+      "rekomendasi": true,
+      "stok_status": "tersedia"
+    },
+    {
+      "id": "SM05",
+      "kategori": "Smoothie",
+      "nama": "Strawberry Smoothie",
+      "komposisi": "Strawberry, Yogurt, Milk Base, Oat",
+      "harga": 21000,
+      "rekomendasi": true,
+      "stok_status": "tersedia"
+    },
+    {
+      "id": "SM06",
+      "kategori": "Smoothie",
+      "nama": "Sunkist Smoothie",
+      "komposisi": "Sunkist, Yogurt, Milk Base, Oat",
+      "harga": 21000,
+      "rekomendasi": false,
+      "stok_status": "tersedia"
+    },
+    {
+      "id": "UB01",
+      "kategori": "Ube",
+      "nama": "Mango Ube",
+      "komposisi": "Mangga, Ube, Oat",
+      "harga": 22000,
+      "rekomendasi": false,
+      "stok_status": "tersedia"
+    },
+    {
+      "id": "UB02",
+      "kategori": "Ube",
+      "nama": "Pineapple Ube",
+      "komposisi": "Nanas, Ube, Oat",
+      "harga": 22000,
+      "rekomendasi": true,
+      "stok_status": "tersedia"
+    },
+    {
+      "id": "UB03",
+      "kategori": "Ube",
+      "nama": "Sunkist Ube",
+      "komposisi": "Sunkist, Ube, Oat",
+      "harga": 24000,
+      "rekomendasi": true,
+      "stok_status": "tersedia"
+    }
   ],
   "laporan_stok": [
     {
@@ -89,9 +455,34 @@
     {
       "order_id": "ORD-001",
       "nama_penerima": "Budi",
-      "item": ["JC01 x2", "SM04 x1"],
+      "item": [
+        "JC01 x2",
+        "SM04 x1"
+      ],
       "alamat": "Jl. Kaliurang KM 12",
       "bukti_transfer": "menunggu_konfirmasi"
+    },
+    {
+      "waktu": "2026-12-30 11:17:27",
+      "nama_pemesan": "toriq",
+      "nama_jus": "Jus Pisang",
+      "jumlah": 1,
+      "harga_str": "Rp17.000",
+      "total_str": "Rp17.000",
+      "alamat": "pgrjurang",
+      "metode": "COD",
+      "status": "Menunggu Konfirmasi"
+    },
+    {
+      "waktu": "2026-12-30 14:55:35",
+      "nama_pemesan": "Toriwq",
+      "nama_jus": "Purple Breeze",
+      "jumlah": 8,
+      "harga_str": "Rp21.000",
+      "total_str": "Rp168.000",
+      "alamat": "phrjr",
+      "metode": "COD",
+      "status": "Menunggu Konfirmasi"
     }
   ]
 }
