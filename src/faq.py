@@ -1,8 +1,11 @@
 FAQ_LENGKAP = {
     "favorit": (
         "Menu Favorit",
-        "Yang paling sering dipesan: Jus Mangga (Rp15.500), Avocado Smoothie (Rp26.000), "
-        "Mango Smoothie (Rp21.000), dan Purple Banana (Rp19.000).",
+        "Yang paling sering dipesan:\n"
+        "- Jus Mangga: Rp15.500\n"
+        "- Avocado Smoothie: Rp26.000\n"
+        "- Mango Smoothie: Rp21.000\n"
+        "- Purple Banana: Rp19.000",
     ),
     "murah": (
         "Menu Paling Murah",
