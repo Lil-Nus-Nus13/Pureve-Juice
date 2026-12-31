@@ -1,14 +1,18 @@
+from datetime import datetime
 from telegram import Update
 from telegram.ext import (
     Application,
     CallbackQueryHandler,
     CommandHandler,
     ContextTypes,
+    MessageHandler,
+    filters,
 )
 
 from admin import lapor_stok, load_data
 from config import BOT_TOKEN, IMAGES_DIR
 from data_menu import MENU_GOFOOD
+from excel_helper import simpan_komplain
 from faq import FAQ_LENGKAP
 from keyboards import (
     admin_keyboard,
@@ -21,9 +25,6 @@ from keyboards import (
     menu_utama_keyboard,
 )
 from order import get_order_handler
-from datetime import datetime
-from admin import load_data, save_data
-from excel_helper import simpan_komplain
 
 
 async def start(update: Update, context: ContextTypes.DEFAULT_TYPE) -> None:
@@ -228,6 +229,7 @@ def main() -> None:
     app.add_handler(CommandHandler("faq", faq))
     app.add_handler(CommandHandler("komplain", komplain))
     app.add_handler(CallbackQueryHandler(button_handler))
+    app.add_handler(MessageHandler(filters.TEXT & ~filters.COMMAND, start))
 
     print("Bot Pureve Juice aktif...")
     app.run_polling()
