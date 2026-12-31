@@ -15,7 +15,7 @@ from data_menu import MENU_GOFOOD
 from excel_helper import simpan_ke_excel
 
 DATA_PATH = Path(__file__).resolve().parent / "data.json"
-INPUT_NAMA, INPUT_JUMLAH, INPUT_ALAMAT, PILIH_BAYAR = range(4)
+INPUT_NAMA, INPUT_JUMLAH, INPUT_ALAMAT, INPUT_CATATAN, PILIH_BAYAR = range(5)
 
 
 def parse_harga(harga_str: str) -> int:
@@ -40,7 +40,6 @@ def pembayaran_keyboard() -> InlineKeyboardMarkup:
 async def mulai_pesan(update: Update, context: ContextTypes.DEFAULT_TYPE) -> int:
     query = update.callback_query
     await query.answer()
-
     _, kode_kat, item_id = query.data.split("_", 2)
     kategori = MENU_GOFOOD.get(kode_kat)
     item = next((x for x in kategori["items"] if x[0] == item_id), None)
@@ -89,6 +88,17 @@ async def input_jumlah(update: Update, context: ContextTypes.DEFAULT_TYPE) -> in
 async def input_alamat(update: Update, context: ContextTypes.DEFAULT_TYPE) -> int:
     context.user_data["pesanan"]["alamat"] = update.message.text.strip()
     await update.message.reply_text(
+        "Ada <b>catatan / permintaan tambahan</b>?\n"
+        "<i>(Contoh: less sugar, pakai stevia, tanpa es, dll. Ketik <code>-</code> jika tidak ada)</i>",
+        parse_mode="HTML",
+    )
+    return INPUT_CATATAN
+
+
+async def input_catatan(update: Update, context: ContextTypes.DEFAULT_TYPE) -> int:
+    teks = update.message.text.strip()
+    context.user_data["pesanan"]["catatan"] = "-" if not teks else teks
+    await update.message.reply_text(
         "Pilih <b>Metode Pembayaran</b>:",
         parse_mode="HTML",
         reply_markup=pembayaran_keyboard(),
@@ -120,6 +130,7 @@ async def pilih_bayar(update: Update, context: ContextTypes.DEFAULT_TYPE) -> int
         "harga_str": p["harga_str"],
         "total_str": total_str,
         "alamat": p["alamat"],
+        "catatan": p.get("catatan", "-"),
         "metode": metode,
         "status": "Menunggu Konfirmasi",
     }
@@ -139,15 +150,18 @@ async def pilih_bayar(update: Update, context: ContextTypes.DEFAULT_TYPE) -> int
         f"- Total: <b>{total_str}</b>\n"
         f"- Nama: {p['nama_pemesan']}\n"
         f"- Alamat: {p['alamat']}\n"
+        f"- Catatan: {p.get('catatan', '-')}\n"
         f"- Pembayaran: <b>{metode}</b>\n\n"
         "Data pesanan sudah tersimpan di Excel dan siap diproses."
     )
+
     tombol = InlineKeyboardMarkup(
         [
             [InlineKeyboardButton("Menu Utama", callback_data="menu_utama")],
             [InlineKeyboardButton("Keluar", callback_data="menu_keluar")],
         ]
     )
+
     await query.edit_message_text(ringkasan, parse_mode="HTML", reply_markup=tombol)
     return ConversationHandler.END
 
@@ -168,6 +182,7 @@ def get_order_handler() -> ConversationHandler:
             INPUT_NAMA: [MessageHandler(filters.TEXT & ~filters.COMMAND, input_nama)],
             INPUT_JUMLAH: [MessageHandler(filters.TEXT & ~filters.COMMAND, input_jumlah)],
             INPUT_ALAMAT: [MessageHandler(filters.TEXT & ~filters.COMMAND, input_alamat)],
+            INPUT_CATATAN: [MessageHandler(filters.TEXT & ~filters.COMMAND, input_catatan)],
             PILIH_BAYAR: [CallbackQueryHandler(pilih_bayar, pattern=r"^(bayar_|batal_pesan)")],
         },
         fallbacks=[CommandHandler("batal", batal_pesan)],
