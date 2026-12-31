@@ -483,6 +483,42 @@
       "alamat": "phrjr",
       "metode": "COD",
       "status": "Menunggu Konfirmasi"
+    },
+    {
+      "waktu": "2026-12-31 10:14:56",
+      "nama_pemesan": "roy",
+      "nama_jus": "Mango Smoothie",
+      "jumlah": 3,
+      "harga_str": "Rp21.000",
+      "total_str": "Rp63.000",
+      "alamat": "magelang",
+      "catatan": "-",
+      "metode": "QRIS",
+      "status": "Menunggu Konfirmasi"
+    },
+    {
+      "waktu": "2026-12-31 10:28:48",
+      "nama_pemesan": "Roy suryo",
+      "nama_jus": "Jus Sirsak",
+      "jumlah": 100,
+      "harga_str": "Rp17.000",
+      "total_str": "Rp1.700.000",
+      "alamat": "Pwr",
+      "catatan": "pake ciu",
+      "metode": "COD",
+      "status": "Menunggu Konfirmasi"
+    },
+    {
+      "waktu": "2026-12-31 13:28:35",
+      "nama_pemesan": "yusuf test",
+      "nama_jus": "Avocado Smoothie",
+      "jumlah": 1,
+      "harga_str": "Rp26.000",
+      "total_str": "Rp26.000",
+      "alamat": "coba coba",
+      "catatan": "es dikit aja",
+      "metode": "COD",
+      "status": "Menunggu Konfirmasi"
     }
   ],
   "komplain": [
