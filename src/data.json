@@ -484,5 +484,13 @@
       "metode": "COD",
       "status": "Menunggu Konfirmasi"
     }
+  ],
+  "komplain": [
+    {
+      "waktu": "2026-12-31 09:11:50",
+      "user_id": 6721104222,
+      "nama": "Riqq",
+      "pesan": "hihhu"
+    }
   ]
 }
