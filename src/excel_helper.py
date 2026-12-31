@@ -80,3 +80,24 @@ def simpan_ke_excel(pesanan: dict) -> None:
     ws.freeze_panes = "A2"
     ws.auto_filter.ref = f"A1:{get_column_letter(len(headers))}{ws.max_row}"
     wb.save(EXCEL_PATH)
+    
+    import os
+from openpyxl import Workbook, load_workbook
+
+import os
+from openpyxl import Workbook, load_workbook
+FILE_KOMPLAIN = os.path.join(os.path.dirname(__file__), "komplain.xlsx")
+
+
+def simpan_komplain(waktu: str, user_id: int, nama: str, pesan: str) -> None:
+    if os.path.exists(FILE_KOMPLAIN):
+        wb = load_workbook(FILE_KOMPLAIN)
+        ws = wb.active
+    else:
+        wb = Workbook()
+        ws = wb.active
+        ws.title = "Komplain"
+        ws.append(["Waktu", "User ID", "Nama", "Pesan Komplain"])
+
+    ws.append([waktu, user_id, nama, pesan])
+    wb.save(FILE_KOMPLAIN)

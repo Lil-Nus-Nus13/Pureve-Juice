@@ -21,7 +21,9 @@ from keyboards import (
     menu_utama_keyboard,
 )
 from order import get_order_handler
-
+from datetime import datetime
+from admin import load_data, save_data
+from excel_helper import simpan_komplain
 
 async def start(update: Update, context: ContextTypes.DEFAULT_TYPE) -> None:
     teks = (
@@ -200,9 +202,16 @@ async def komplain(update: Update, context: ContextTypes.DEFAULT_TYPE) -> None:
     if not context.args:
         await update.message.reply_text("Gunakan: /komplain <detail kendala pesanan>")
         return
+
     pesan = " ".join(context.args)
+    waktu = datetime.now().strftime("%Y-%m-%d %H:%M:%S")
+    user_id = update.effective_user.id
+    nama = update.effective_user.first_name
+
+    simpan_komplain(waktu, user_id, nama, pesan)
+
     await update.message.reply_text(
-        f"Komplain kamu sudah dicatat (simulasi):\n\"{pesan}\"\nTim kami akan segera menindaklanjuti."
+        f'Komplain kamu sudah dicatat:\n"{pesan}"\nTim kami akan segera menindaklanjuti.'
     )
 
 
