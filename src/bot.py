@@ -25,6 +25,7 @@ from datetime import datetime
 from admin import load_data, save_data
 from excel_helper import simpan_komplain
 
+
 async def start(update: Update, context: ContextTypes.DEFAULT_TYPE) -> None:
     teks = (
         "<b>Selamat datang di Pureve Juice Bot!</b>\n\n"
@@ -34,6 +35,7 @@ async def start(update: Update, context: ContextTypes.DEFAULT_TYPE) -> None:
         "- Outlet 4: 08:00 - 22:00\n\n"
         "Silakan pilih menu di bawah ini:"
     )
+
     if update.message:
         await update.message.reply_text(
             teks, parse_mode="HTML", reply_markup=menu_utama_keyboard()
@@ -81,6 +83,7 @@ async def button_handler(update: Update, context: ContextTypes.DEFAULT_TYPE) -> 
             await query.edit_message_text(
                 teks, parse_mode="HTML", reply_markup=kategori_keyboard()
             )
+
     elif query.data == "menu_admin":
         teks = (
             "<b>Hubungi Admin / Komplain</b>\n\n"
@@ -145,12 +148,11 @@ async def button_handler(update: Update, context: ContextTypes.DEFAULT_TYPE) -> 
             )
 
     elif query.data == "menu_stok":
-        items = data.get("stok", {}).values()
-        baris = [
-            f"- {item['nama']}: <b>{item['status']}</b> (stok: {item['jumlah']})"
-            for item in items
-        ]
-        teks = "<b>Status Stok (Simulasi)</b>\n\n" + "\n".join(baris)
+        teks = (
+            "<b>Status Stok Menu Pureve Juice</b>\n\n"
+            "Semua menu <b>tersedia</b> hari ini!\n"
+            "Silakan langsung pilih menu favoritmu untuk memesan."
+        )
         await query.edit_message_text(
             teks, parse_mode="HTML", reply_markup=back_utama_keyboard()
         )
@@ -176,12 +178,9 @@ async def button_handler(update: Update, context: ContextTypes.DEFAULT_TYPE) -> 
 
 
 async def stok(update: Update, context: ContextTypes.DEFAULT_TYPE) -> None:
-    items = load_data().get("stok", {}).values()
-    baris = [
-        f"- {item['nama']}: {item['status']} (stok: {item['jumlah']})"
-        for item in items
-    ]
-    await update.message.reply_text("Status stok (simulasi):\n" + "\n".join(baris))
+    await update.message.reply_text(
+        "Status Stok Menu Pureve Juice:\n\nSemua menu tersedia hari ini! Silakan langsung memesan."
+    )
 
 
 async def faq(update: Update, context: ContextTypes.DEFAULT_TYPE) -> None:
@@ -190,11 +189,13 @@ async def faq(update: Update, context: ContextTypes.DEFAULT_TYPE) -> None:
         daftar = ", ".join(list(FAQ_LENGKAP.keys()) + list(data.keys()))
         await update.message.reply_text(f"Pilih topik FAQ: {daftar}")
         return
+
     topik = context.args[0].lower()
     if topik in FAQ_LENGKAP:
         judul, jawaban = FAQ_LENGKAP[topik]
         await update.message.reply_text(f"{judul}\n\n{jawaban}")
         return
+
     await update.message.reply_text(data.get(topik, f"Topik '{topik}' tidak ditemukan."))
 
 
