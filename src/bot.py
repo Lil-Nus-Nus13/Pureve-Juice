@@ -47,7 +47,10 @@ async def start(update: Update, context: ContextTypes.DEFAULT_TYPE) -> None:
             await query.message.reply_text(
                 teks, parse_mode="HTML", reply_markup=menu_utama_keyboard()
             )
-            await query.message.delete()
+            try:
+                await query.message.delete()
+            except Exception:
+                pass
         else:
             await query.edit_message_text(
                 teks, parse_mode="HTML", reply_markup=menu_utama_keyboard()
@@ -69,21 +72,45 @@ async def button_handler(update: Update, context: ContextTypes.DEFAULT_TYPE) -> 
         )
         if query.message.photo:
             await query.message.reply_text(teks, parse_mode="HTML")
-            await query.message.delete()
+            try:
+                await query.message.delete()
+            except Exception:
+                pass
         else:
             await query.edit_message_text(teks, parse_mode="HTML")
 
     elif query.data == "menu_pesan":
-        teks = "<b>Pilih Kategori Jus</b>\n\nSilakan pilih jenis minuman yang kamu inginkan:"
-        if query.message.photo:
-            await query.message.reply_text(
-                teks, parse_mode="HTML", reply_markup=kategori_keyboard()
-            )
-            await query.message.delete()
+        path_brosur = IMAGES_DIR / "menu_lengkap.png"
+        teks = (
+            "<b>Daftar Menu Pureve Juice</b>\n\n"
+            "Silakan pilih kategori di bawah untuk mulai memesan:"
+        )
+
+        if path_brosur.exists():
+            with open(path_brosur, "rb") as foto:
+                await query.message.reply_photo(
+                    photo=foto,
+                    caption=teks,
+                    parse_mode="HTML",
+                    reply_markup=kategori_keyboard(),
+                )
+            try:
+                await query.message.delete()
+            except Exception:
+                pass
         else:
-            await query.edit_message_text(
-                teks, parse_mode="HTML", reply_markup=kategori_keyboard()
-            )
+            if query.message.photo:
+                await query.message.reply_text(
+                    teks, parse_mode="HTML", reply_markup=kategori_keyboard()
+                )
+                try:
+                    await query.message.delete()
+                except Exception:
+                    pass
+            else:
+                await query.edit_message_text(
+                    teks, parse_mode="HTML", reply_markup=kategori_keyboard()
+                )
 
     elif query.data == "menu_admin":
         teks = (
@@ -101,12 +128,22 @@ async def button_handler(update: Update, context: ContextTypes.DEFAULT_TYPE) -> 
         kategori = MENU_GOFOOD.get(kode_kat)
         if not kategori:
             return
+
+        # Kunci tombol kategori supaya klik ke-2 tidak mengirim daftar menu dobel
+        try:
+            await query.edit_message_reply_markup(reply_markup=None)
+        except Exception:
+            pass
+
         teks = f"<b>{kategori['judul']}</b>\n\nSilakan pilih jus untuk melihat foto & detailnya:"
         if query.message.photo:
             await query.message.reply_text(
                 teks, parse_mode="HTML", reply_markup=items_keyboard(kode_kat)
             )
-            await query.message.delete()
+            try:
+                await query.message.delete()
+            except Exception:
+                pass
         else:
             await query.edit_message_text(
                 teks, parse_mode="HTML", reply_markup=items_keyboard(kode_kat)
@@ -118,6 +155,12 @@ async def button_handler(update: Update, context: ContextTypes.DEFAULT_TYPE) -> 
         item = next((x for x in kategori["items"] if x[0] == item_id), None) if kategori else None
         if not item:
             return
+
+        # Kunci tombol item supaya klik cepat tidak mengirim foto jus dobel
+        try:
+            await query.edit_message_reply_markup(reply_markup=None)
+        except Exception:
+            pass
 
         _, nama, harga, status, file_gambar, deskripsi = item
         status_teks = "Tersedia" if status == "Ready" else "Habis"
@@ -140,7 +183,10 @@ async def button_handler(update: Update, context: ContextTypes.DEFAULT_TYPE) -> 
                 await query.message.reply_photo(
                     photo=foto, caption=caption, parse_mode="HTML", reply_markup=tombol
                 )
-            await query.message.delete()
+            try:
+                await query.message.delete()
+            except Exception:
+                pass
         else:
             await query.edit_message_text(
                 caption + f"\n\n<i>(Foto belum tersedia di src/images/{kode_kat.upper()}/)</i>",
