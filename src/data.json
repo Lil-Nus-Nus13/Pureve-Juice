@@ -519,6 +519,30 @@
       "catatan": "es dikit aja",
       "metode": "COD",
       "status": "Menunggu Konfirmasi"
+    },
+    {
+      "waktu": "2027-01-02 11:46:45",
+      "nama_pemesan": "Tor",
+      "nama_jus": "Jus Apel",
+      "jumlah": 2,
+      "harga_str": "Rp19.000",
+      "total_str": "Rp38.000",
+      "alamat": "pgrj (WA: 088)",
+      "catatan": "Gula: Normal, Susu: Normal, Es: Normal",
+      "metode": "COD",
+      "status": "Menunggu Konfirmasi"
+    },
+    {
+      "waktu": "2027-01-02 11:48:50",
+      "nama_pemesan": "r",
+      "nama_jus": "Jus Strawberry",
+      "jumlah": 2,
+      "harga_str": "Rp19.000",
+      "total_str": "Rp38.000",
+      "alamat": "pgrj (WA: 888)",
+      "catatan": "Gula: Normal, Susu: Normal, Es: Normal",
+      "metode": "COD",
+      "status": "Menunggu Konfirmasi"
     }
   ],
   "komplain": [
